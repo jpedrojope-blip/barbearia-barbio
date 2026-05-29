@@ -1,0 +1,339 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Barbio Barbearia Premium</title>
+    <meta
+      name="description"
+      content="Barbio Barbearia Premium em Brás de Pina. Cortes, barba, pigmentação e agendamento pelo WhatsApp."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" aria-label="Navegacao principal">
+      <a class="brand" href="#inicio">BARBIO</a>
+      <nav class="nav-links" aria-label="Seções">
+        <a href="#inicio">Home</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#agenda">Agenda</a>
+      </nav>
+      <a class="header-cta" href="#agenda">Agendar</a>
+    </header>
+
+    <main>
+      <section class="hero" id="inicio" aria-label="Barbio Barbearia Premium">
+        <div class="hero-sticky">
+          <div class="hero-logo" aria-hidden="true">
+            <video
+              class="hero-logo-video"
+              src="video_gop1_intra_fixed.mp4"
+              preload="auto"
+              autoplay
+              loop
+              muted
+              playsinline
+            ></video>
+          </div>
+          <div class="hero-copy">
+            <p class="eyebrow">Barbearia premium</p>
+            <h1>Mais que corte. Presença.</h1>
+            <p class="hero-subtitle">Desde 2013 transformando estilo em identidade.</p>
+            <div class="hero-actions">
+              <a class="primary-button" href="#agenda">Escolher horário</a>
+              <a class="ghost-button" href="#sobre">Conhecer a Barbio</a>
+            </div>
+          </div>
+          <div class="scroll-cue" aria-hidden="true">
+            <span></span>
+          </div>
+        </div>
+      </section>
+
+      <section class="about reveal-section" id="sobre">
+        <div class="about-media">
+          <img
+            src="https://www.figma.com/api/mcp/asset/5761dc79-e65f-4788-bd70-a25bc99dd66a"
+            alt="Ambiente interno da Barbio Barbearia"
+          />
+        </div>
+        <div class="about-copy">
+          <p class="eyebrow">Experiencia Barbio</p>
+          <h2>Tradição, estilo e acabamento de verdade.</h2>
+          <p>
+            Um espaço masculino em Brás de Pina para corte, barba e cuidados com presença.
+            Atendimento direto, ambiente moderno e resultado feito para acompanhar sua rotina.
+          </p>
+          <div class="about-grid">
+            <article>
+              <strong>Desde 2013</strong>
+              <span>Estilo tratado como identidade.</span>
+            </article>
+            <article>
+              <strong>Brás de Pina</strong>
+              <span>Av. Antenor Navarro, 79.</span>
+            </article>
+            <article>
+              <strong>09:30</strong>
+              <span>Atendimento de segunda a sabado.</span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="services" id="servicos">
+        <div class="section-heading">
+          <p class="eyebrow">Serviços</p>
+          <h2>Tabela de preços.</h2>
+        </div>
+        <div class="price-table">
+          <!-- Coluna 1: Cabelo -->
+          <div class="price-column">
+            <div class="price-category">
+              <h3>Cabelo</h3>
+              <article class="service-card featured">
+                <div>
+                  <strong>Corte Modelado</strong>
+                  <p>30 min</p>
+                </div>
+                <span>R$ 45</span>
+                <button type="button" class="service-booking-button" data-service="Corte Modelado">Agendar</button>
+              </article>
+              <article class="service-card">
+                <div>
+                  <strong>Corte Simples (Máquina 1 Pente)</strong>
+                  <p>15 min</p>
+                </div>
+                <span>R$ 20</span>
+                <button type="button" class="service-booking-button" data-service="Corte Simples (Máquina 1 Pente)">Agendar</button>
+              </article>
+              <article class="service-card">
+                <div>
+                  <strong>Acabamento (Pezinho)</strong>
+                  <p>10 min</p>
+                </div>
+                <span>R$ 15</span>
+                <button type="button" class="service-booking-button" data-service="Acabamento (Pezinho)">Agendar</button>
+              </article>
+              <article class="service-card">
+                <div>
+                  <strong>Sobrancelha</strong>
+                  <p>10 min</p>
+                </div>
+                <span>R$ 15</span>
+                <button type="button" class="service-booking-button" data-service="Sobrancelha">Agendar</button>
+              </article>
+            </div>
+          </div>
+
+          <!-- Coluna 2: Barba e Depilação -->
+          <div class="price-column">
+            <div class="price-category">
+              <h3>Barba e Bigode</h3>
+              <article class="service-card">
+                <div>
+                  <strong>Barba Modelada</strong>
+                  <p>25 min</p>
+                </div>
+                <span>R$ 30</span>
+                <button type="button" class="service-booking-button" data-service="Barba Modelada">Agendar</button>
+              </article>
+              <article class="service-card">
+                <div>
+                  <strong>Barba Simples</strong>
+                  <p>20 min</p>
+                </div>
+                <span>R$ 30</span>
+                <button type="button" class="service-booking-button" data-service="Barba Simples">Agendar</button>
+              </article>
+              <article class="service-card">
+                <div>
+                  <strong>Barba + Pigmentação</strong>
+                  <p>35 min</p>
+                </div>
+                <span>R$ 40</span>
+                <button type="button" class="service-booking-button" data-service="Barba + Pigmentação">Agendar</button>
+              </article>
+              <article class="service-card">
+                <div>
+                  <strong>Barboterapia (Barba na Toalha Quente)</strong>
+                  <p>35 min</p>
+                </div>
+                <span>R$ 40</span>
+                <button type="button" class="service-booking-button" data-service="Barboterapia (Barba na Toalha Quente)">Agendar</button>
+              </article>
+            </div>
+
+            <div class="price-category">
+              <h3>Depilação Masculina</h3>
+              <article class="service-card">
+                <div>
+                  <strong>Nariz</strong>
+                  <p>10 min</p>
+                </div>
+                <span>R$ 20</span>
+                <button type="button" class="service-booking-button" data-service="Nariz">Agendar</button>
+              </article>
+              <article class="service-card">
+                <div>
+                  <strong>Nariz + Orelha</strong>
+                  <p>15 min</p>
+                </div>
+                <span>R$ 30</span>
+                <button type="button" class="service-booking-button" data-service="Nariz + Orelha">Agendar</button>
+              </article>
+            </div>
+          </div>
+
+          <!-- Coluna 3: Combos -->
+          <div class="price-column">
+            <div class="price-category">
+              <h3>Combos</h3>
+              <article class="service-card featured">
+                <div>
+                  <strong>Cabelo e Barba</strong>
+                  <p>60 min</p>
+                </div>
+                <span>R$ 75</span>
+                <button type="button" class="service-booking-button" data-service="Cabelo e Barba">Agendar</button>
+              </article>
+              <article class="service-card">
+                <div>
+                  <strong>Cabelo, Barba e Sobrancelha</strong>
+                  <p>60 min</p>
+                </div>
+                <span>R$ 80</span>
+                <button type="button" class="service-booking-button" data-service="Cabelo, Barba e Sobrancelha">Agendar</button>
+              </article>
+              <article class="service-card">
+                <div>
+                  <strong>Cabelo e Platinado</strong>
+                  <p>60 min</p>
+                </div>
+                <span>R$ 130</span>
+                <button type="button" class="service-booking-button" data-service="Cabelo e Platinado">Agendar</button>
+              </article>
+              <article class="service-card">
+                <div>
+                  <strong>Corte com Pigmentação</strong>
+                  <p>50 min</p>
+                </div>
+                <span>R$ 60</span>
+                <button type="button" class="service-booking-button" data-service="Corte com Pigmentação">Agendar</button>
+              </article>
+              <article class="service-card">
+                <div>
+                  <strong>Corte com Sobrancelha</strong>
+                  <p>30 min</p>
+                </div>
+                <span>R$ 50</span>
+                <button type="button" class="service-booking-button" data-service="Corte com Sobrancelha">Agendar</button>
+              </article>
+              <article class="service-card">
+                <div>
+                  <strong>Corte e Reflexo</strong>
+                  <p>60 min</p>
+                </div>
+                <span>R$ 110</span>
+                <button type="button" class="service-booking-button" data-service="Corte e Reflexo">Agendar</button>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="booking" id="agenda">
+        <div class="booking-intro">
+          <p class="eyebrow">Agendamento</p>
+          <h2>Seu visual começa aqui.</h2>
+          <p>
+            Selecione serviço, barbeiro e horário. No final, a confirmação abre direto no WhatsApp.
+          </p>
+          <div class="business-info">
+            <span>Av. Antenor Navarro, 79 - Brás de Pina</span>
+            <span>Seg 09:30-17:30 | Ter-Sab 09:30-19:30</span>
+          </div>
+        </div>
+
+        <form class="booking-panel" id="booking-form">
+          <label>
+            Nome
+            <input id="client-name" name="name" type="text" placeholder="Seu nome" required />
+          </label>
+
+          <div class="form-row">
+            <label>
+              Serviço
+              <select id="service" name="service" required>
+                <option value="Corte Modelado">Corte Modelado</option>
+                <option value="Cabelo e Barba">Cabelo e Barba</option>
+                <option value="Cabelo, Barba e Sobrancelha">Cabelo, Barba e Sobrancelha</option>
+                <option value="Cabelo e Platinado">Cabelo e Platinado</option>
+                <option value="Corte com Pigmentação">Corte com Pigmentação</option>
+                <option value="Corte com Sobrancelha">Corte com Sobrancelha</option>
+                <option value="Corte e Reflexo">Corte e Reflexo</option>
+                <option value="Corte Simples (Máquina 1 Pente)">Corte Simples (Máquina 1 Pente)</option>
+                <option value="Acabamento (Pezinho)">Acabamento (Pezinho)</option>
+                <option value="Sobrancelha">Sobrancelha</option>
+                <option value="Barba Modelada">Barba Modelada</option>
+                <option value="Barba Simples">Barba Simples</option>
+                <option value="Barba + Pigmentação">Barba + Pigmentação</option>
+                <option value="Barboterapia (Barba na Toalha Quente)">Barboterapia (Barba na Toalha Quente)</option>
+                <option value="Nariz">Nariz</option>
+                <option value="Nariz + Orelha">Nariz + Orelha</option>
+              </select>
+            </label>
+            <label>
+              Barbeiro
+              <select id="barber" name="barber" required>
+                <option value="Barbio">Barbio</option>
+                <option value="Primeiro disponível">Primeiro disponível</option>
+                <option value="Especialista em corte">Especialista em corte</option>
+                <option value="Especialista em barba">Especialista em barba</option>
+              </select>
+            </label>
+          </div>
+
+          <div class="form-row">
+            <label>
+              Data
+              <input id="date" name="date" type="date" required />
+            </label>
+            <label>
+              Horário
+              <select id="time" name="time" required></select>
+            </label>
+          </div>
+
+          <label>
+            Observação
+            <textarea
+              id="notes"
+              name="notes"
+              rows="3"
+              placeholder="Preferência de corte, barba ou algum detalhe"
+            ></textarea>
+          </label>
+
+          <button class="submit-button" type="submit">Confirmar no WhatsApp</button>
+          <p class="form-note">A agenda sera enviada para o numero (21) 97957-6258.</p>
+        </form>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <strong>BARBIO</strong>
+      <span>Barbearia Premium - Rio de Janeiro</span>
+      <span>© 2026 Barbio Barbearia. Todos os direitos reservados.</span>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
